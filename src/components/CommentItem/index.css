@@ -1,0 +1,134 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+
+.comment-item {
+  list-style-type: none;
+  border-bottom: 1px solid #dee0e3;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.comment-top-section {
+  display: flex;
+}
+
+.initial-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.initial {
+  font-size: 18px;
+}
+
+.comment-details {
+  flex-grow: 1;
+}
+
+.name-time-container {
+  display: flex;
+  align-items: center;
+}
+
+.name {
+  color: #334155;
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+.time {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.comment {
+  color: #64748b;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.like-button,
+.delete-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.like-button {
+  display: flex;
+  align-items: center;
+}
+
+.like-image {
+  margin-right: 8px;
+}
+
+.active-like {
+  color: #0b69ff;
+}
+
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}

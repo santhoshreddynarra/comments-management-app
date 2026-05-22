@@ -1,0 +1,83 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  font-family: 'Roboto';
+}
+
+.comments-container {
+  width: 90%;
+  max-width: 1000px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-container {
+  width: 40%;
+}
+
+.heading {
+  color: #1e293b;
+  font-size: 40px;
+}
+
+.description {
+  color: #475569;
+  font-size: 16px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.button {
+  background-color: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.comments-image {
+  width: 400px;
+}
+
+.separator {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #dee0e3;
+}
+
+.comments-header {
+  display: flex;
+  align-items: center;
+}
+
+.count {
+  background-color: #0284c7;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.comments-text {
+  color: #334155;
+  font-size: 18px;
+}
+
+.comments-list {
+  padding-left: 0;
+}
